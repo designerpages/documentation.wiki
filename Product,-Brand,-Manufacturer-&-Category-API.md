@@ -1,5 +1,12 @@
 The following api's power things such as Showrooms, interior design, Neocon and the facebook page. When no format is specified json is returned
 
+### List of Types
+
+* Brands
+* Category
+* Product
+* Updates
+
 ### DesignerPages Endpoints
 All of the endpoints below are powered by the designerpages application.  as such all endpoints should be prefaced by https://www.designerpages.com
 
@@ -150,6 +157,7 @@ Whether one wants to use v1 or v2 of an endpoint depends entirely upon the needs
   * controller#action: products#show
   * parameters
     * id (required): unique integer value of products, ex: api/products/13453
+    * specs: include mapping of specification foreign keys to their names, ex [/products/1463262.json?specs=1](https://www.designerpages.com/products/1463262.json?specs=1)
 * [/api/v2/products](https://www.designerpages.com/api/v2/products?brand_id=78&dpc_id=262&page=2&per_page=75)
   * partner endpoint: /api/v2/products
   * version: 2
