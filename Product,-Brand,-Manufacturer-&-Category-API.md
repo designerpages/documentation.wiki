@@ -174,7 +174,7 @@ Whether one wants to use v1 or v2 of an endpoint depends entirely upon the needs
   * purpose: list all products added since datetime
   * controller#action: api/v2/updates#products
   * parameters
-    * datetime (required): date/time in unix format (seconds unix epoch)
+    * datetime (required): date/time in unix format (seconds since unix epoch)
     * per page: defaults to 50 when not supplied
     * page: defaults to 1 when not supplied
 * [/api/updates/brands](https://www.designerpages.com/api/v2/updates/brands?datetime=1397510821)
@@ -184,7 +184,7 @@ Whether one wants to use v1 or v2 of an endpoint depends entirely upon the needs
   * purpose: list all products added since datetime
   * controller#action: api/v2/updates#brands
   * parameters
-    * datetime (required): date/time in unix format (seconds unix epoch)
+    * datetime (required): date/time in unix format (seconds since unix epoch)
     * per page: defaults to 50 when not supplied
     * page: defaults to 1 when not supplied
 * [/api/updates/specifications](https://www.designerpages.com/api/v2/updates/specifications?datetime=1397510821)
@@ -194,7 +194,7 @@ Whether one wants to use v1 or v2 of an endpoint depends entirely upon the needs
   * purpose: list all products added since datetime
   * controller#action: api/v2/updates#specifications
   * parameters
-    * datetime (required): date/time in unix format (seconds unix epoch)
+    * datetime (required): date/time in unix format (seconds since unix epoch)
     * per page: defaults to 50 when not supplied
     * page: defaults to 1 when not supplied
 
