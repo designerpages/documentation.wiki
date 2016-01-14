@@ -82,8 +82,8 @@ Whether one wants to use v1 or v2 of an endpoint depends entirely upon the needs
   * parameters
     * per page: defaults to 50 when not supplied
     * page: defaults to 1 when not supplied
-    * specs: when ANY value is supplied, product specifications are included [example](https://www.designerpages.com/api/v2/brands/105162/products?specs=1&product_ids[]=4563961)
-    * product_ids: only retrieves selected product_ids [example](https://www.designerpages.com/api/v2/brands/105162/products?specs=1&product_ids[]=4563961)
+    * specs: when ANY value is supplied, product specifications are included. [example](https://www.designerpages.com/api/v2/brands/105162/products?specs=1&product_ids[]=4563961)
+    * product_ids: only retrieves selected product_ids. [example](https://www.designerpages.com/api/v2/brands/105162/products?specs=1&product_ids[]=4563961)
 * [/api/v2/brands/:brand_id/products](https://www.designerpages.com/api/brands/412/products)
   * partner endpoint: /api/partner/:api_key/brands/:id/products
   * version: 2
@@ -169,10 +169,10 @@ Whether one wants to use v1 or v2 of an endpoint depends entirely upon the needs
     * brand_id: id(s) of brand/manufacturer that should be matched. can either be a scalar or an array (ex: brand_id=6 or brand[]=6&brand_id[]=8 both work)
     * manufacturer_id: id(s) of brand/manufacturer that should be matched.  EXACT SAME AS BRAND_ID PARAMETER can either be a scalar or an array (ex: manufacturer_id=6 or manufacturer_id[]=6&manufacturer_id[]=8 both work)
     * dpc_id: id(s) of dp_category that should be matched.  can either be a scalar or an array (ex: dpc_id=6 or dpc_id[]=6 both work)
-    * product_ids: ids of products that should be retrieved [example](https://www.designerpages.com/api/v2/categories/1042/products?specs=1&product_ids[]=4563961)
+    * product_ids: ids of products that should be retrieved. [example](https://www.designerpages.com/api/v2/categories/1042/products?specs=1&product_ids[]=4563961)
     * per page: defaults to 50 when not supplied
     * page: defaults to 1 when not supplied
-    * specs: when ANY value is supplied, product specifications are included [example](https://www.designerpages.com/api/v2/categories/1042/products?specs=1&product_ids[]=4563961)
+    * specs: when ANY value is supplied, product specifications are included. [example](https://www.designerpages.com/api/v2/categories/1042/products?specs=1&product_ids[]=4563961)
 
 ####<a name="updates"></a>Updates
 
@@ -186,8 +186,8 @@ Whether one wants to use v1 or v2 of an endpoint depends entirely upon the needs
     * datetime (required): date/time in unix format (seconds since unix epoch)
     * per page: defaults to 50 when not supplied
     * page: defaults to 1 when not supplied
-    * specs: when ANY value is supplied, product specifications are included [example](https://www.designerpages.com/api/v2/brands/105162/products?specs=1&product_ids[]=4563961)
-    * product_ids: only retrieves selected product_ids [example](https://www.designerpages.com/api/v2/products?datetime=0&specs=1&product_ids[]=4563961)
+    * specs: when ANY value is supplied, product specifications are included. [example](https://www.designerpages.com/api/v2/brands/105162/products?specs=1&product_ids[]=4563961)
+    * product_ids: only retrieves selected product_ids. [example](https://www.designerpages.com/api/v2/products?datetime=0&specs=1&product_ids[]=4563961)
 * [/api/updates/brands](https://www.designerpages.com/api/v2/products?datetime=0&specs=1&product_ids[]=4563961)
   * partner endpoint: /api/partner/:api_key/brands/products
   * version: 2
