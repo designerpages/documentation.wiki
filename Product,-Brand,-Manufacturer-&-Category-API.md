@@ -3,9 +3,9 @@ The following api's power things such as Showrooms, interior design, Neocon and 
 ### List of Types
 
 * [Brands](#brands)
-* Category
-* Product
-* Updates
+* [Category](#category)
+* [Product](#product)
+* [Updates](#updates)
 
 ### DesignerPages Endpoints
 All of the endpoints below are powered by the designerpages application.  as such all endpoints should be prefaced by https://www.designerpages.com
@@ -93,7 +93,7 @@ Whether one wants to use v1 or v2 of an endpoint depends entirely upon the needs
     * per page: defaults to 50 when not supplied
     * page: defaults to 1 when not supplied
 
-####Category Info
+####<a name="category"></a>Category Info
 * [/categories/:id](https://www.designerpages.com/categories/492)
   * version: N/A
   * full path: N/A
@@ -137,7 +137,7 @@ Whether one wants to use v1 or v2 of an endpoint depends entirely upon the needs
     * none    
 
 
-####Product Info
+####<a name="product"></a>Product Info
 * [/search/products?query=string](https://www.designerpages.com/search/products?query=chair)
   * version: N/A
   * full path: N/A
@@ -173,7 +173,7 @@ Whether one wants to use v1 or v2 of an endpoint depends entirely upon the needs
     * page: defaults to 1 when not supplied
 
 
-####Updates
+####<a name="updates"></a>Updates
 
 * [/api/updates/products](https://www.designerpages.com/api/v2/updates/products?datetime=1397510821)
   * partner endpoint: /api/partner/:api_key/updates/products
