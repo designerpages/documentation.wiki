@@ -2,7 +2,7 @@ The following api's power things such as Showrooms, interior design, Neocon and 
 
 ### List of Types
 
-* [#brands](Brands)
+* [Brands](#brands)
 * Category
 * Product
 * Updates
