@@ -2,7 +2,7 @@ The following api's power things such as Showrooms, interior design, Neocon and 
 
 ### List of Types
 
-* Brands
+* [#brands](Brands)
 * Category
 * Product
 * Updates
@@ -26,7 +26,7 @@ All v2 endpoints will accept the per_page and page query parameter.  The default
 Whether one wants to use v1 or v2 of an endpoint depends entirely upon the needs and whims of the developer
 
 
-####Brands Info
+####<a name="brands"></a>Brands Info
 * [/brands/:id](https://www.designerpages.com/brands/78)
   * version: N/A
   * full path: N/A
