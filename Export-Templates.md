@@ -8,7 +8,11 @@ The goal of the Export Template Feature is to allow exports (pdfs now and maybe 
 
 <dl>
 <dt>Project</dt>
-<dd>*******</dt>
+<dd>***Need Copy****</dt>
+<dt>Product</dt>
+<dd>A product from the Designer Pages catalog.  This includes both normal products and stubs</dt>
+<dt>Project Product</dt>
+<dd>The glue between the project and the product.  It is project products that are looped over in templates.  It is the project product that is assigned a status, nested products, customs attributes and other metadata</dt>
 </dl>
 
 
