@@ -8,7 +8,7 @@ The goal of the Export Template Feature is to allow exports (pdfs now and maybe 
 
 <dl>
 <dt>Project</dt>
-<dd>***Need Copy****</dt>
+<dd>The task being done for a client/dt>
 <dt>Product</dt>
 <dd>A product from the Designer Pages catalog.  This includes both normal products and stubs</dt>
 <dt>Project Product</dt>
@@ -32,14 +32,14 @@ Flow templates control how the data of a project is iterated across.  Flow templ
 
 The style of an export is dictated by the contents of the export template
 
-# Anatomy of an Export
+#### Anatomy of an Export
+###### Basic Metadata
 * name: name of template
 * description: description of template
 * family: whether the template is part of the List, Full or Simple families of templates
-
-
-* stylesheet:
-* javascript:
+###### Advanced
+* stylesheet: There are a set of predefined css classes already defined, but each template can have its own custom css.  These definition will ONLY apply to the current export.
+* javascript: Javascript can be defined to handle complex layout, logic and styling for the template. It will will ONLY apply to the current export
 
 
 
