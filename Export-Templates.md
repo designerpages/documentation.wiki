@@ -16,12 +16,17 @@ The goal of the Export Template Feature is to allow exports (pdfs now and maybe 
 </dl>
 
 
-## Flow Template + Export Template
+## Flow Template + Export Template = PDF Export
 
 There are two kinds of templates.  Flow Templates and Export Templates.
 
 ### Flow Templates
 
-Flow templates control how the data of a project is iterated across.
+Flow templates control how the data of a project is iterated across.  Flow templates can only be edited 
 
-* Default template (aptly labeled default) loops over the products in a project
+* Default: (aptly labeled default) loops over the project products in a project. There are no sub groupings of content
+* Rooms (ONLY COMPATIBLE WITH LIST EXPORT TEMPLATES): loops over all the rooms in a project, then lists the project product in those rooms
+* Manufacturer: loops over all the manufacturers in a project, then lists the project product with that manufacturer
+
+### Export Templates
+
