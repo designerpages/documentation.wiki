@@ -30,3 +30,41 @@ Flow templates control how the data of a project is iterated across.  Flow templ
 
 ### Export Templates
 
+The style of an export is dictated by the contents of the export template
+
+# Anatomy of an Export
+* name: name of template
+* description: description of template
+* family: whether the template is part of the List, Full or Simple families of templates
+
+
+* stylesheet:
+* javascript:
+
+
+
+* cover_page:
+* header:
+* product_preface:
+* product_body: This is
+* product_postface:
+* footer:
+* final_page:
+* json_values:
+
+* filename_prefix:
+* filename_suffix:
+* header_margin:
+* footer_margin:
+* left_margin:
+* right_margin:
+* created_at:
+* updated_at:
+
+
+### Steps
+
+1. Select a pdf
+
+## 
+
