@@ -33,25 +33,23 @@ Flow templates control how the data of a project is iterated across.  Flow templ
 The style of an export is dictated by the contents of the export template
 
 #### Anatomy of an Export
-###### Basic Metadata
+###### Basic Attributes
 * name: name of template
 * description: description of template
 * family: whether the template is part of the List, Full or Simple families of templates
-###### Advanced
+###### Advanced Attributes
 * stylesheet: There are a set of predefined css classes already defined, but each template can have its own custom css.  These definition will ONLY apply to the current export.
 * javascript: Javascript can be defined to handle complex layout, logic and styling for the template. It will will ONLY apply to the current export
-
-
-
-* cover_page:
-* header:
-* product_preface:
-* product_body: This is
-* product_postface:
-* footer:
-* final_page:
-* json_values:
-
+###### Various Page
+* cover_page: first page of export once per export
+* header: content rendered on top of over every page in export
+* product_preface: content rendered before every project product
+* product_body: content rendered for every project product
+* product_postface: content rendered after every project product
+* footer: content rendered on the bottom of of over every page in export
+* final_page: last page of export
+###### 
+when a pdf is downloaded it will be in the format of 
 * filename_prefix:
 * filename_suffix:
 * header_margin:
