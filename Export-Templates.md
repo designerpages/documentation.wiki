@@ -37,10 +37,10 @@ The style of an export is dictated by the contents of the export template
 * name: name of template
 * description: description of template
 * family: whether the template is part of the List, Full or Simple families of templates
-###### Advanced Attributes
+###### Styling Attributes
 * stylesheet: There are a set of predefined css classes already defined, but each template can have its own custom css.  These definition will ONLY apply to the current export.
 * javascript: Javascript can be defined to handle complex layout, logic and styling for the template. It will will ONLY apply to the current export
-###### Various Page
+###### Various Pages
 * cover_page: first page of export once per export
 * header: content rendered on top of over every page in export
 * product_preface: content rendered before every project product
@@ -48,16 +48,17 @@ The style of an export is dictated by the contents of the export template
 * product_postface: content rendered after every project product
 * footer: content rendered on the bottom of of over every page in export
 * final_page: last page of export
-###### 
-when a pdf is downloaded it will be in the format of 
-* filename_prefix:
-* filename_suffix:
-* header_margin:
-* footer_margin:
-* left_margin:
-* right_margin:
-* created_at:
-* updated_at:
+###### Settings
+when a pdf is downloaded it will be in the format of
+```(filename_prefix) (Name of Project) (filename_suffix) (name of template).pdf```
+* filename_prefix: words before the project name in the filename
+* filename_suffix: words after the project name in the filename
+###### Margin
+* header_margin: how much is reserved for the header
+* footer_margin: how much is reserved for the footer
+* left_margin: left margin
+* right_margin: right margin
+
 
 
 ### Steps
