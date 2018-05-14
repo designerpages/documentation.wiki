@@ -50,6 +50,7 @@ The style of an export is dictated by the contents of the export template
 * final_page: last page of export
 ###### Settings
 when a pdf is downloaded it will be in the format of
+
 ```(filename_prefix) (Name of Project) (filename_suffix) (name of template).pdf```
 * filename_prefix: words before the project name in the filename
 * filename_suffix: words after the project name in the filename
