@@ -38,7 +38,7 @@ The style of an export is dictated by the contents of the export template
 * description: description of template
 * family: whether the template is part of the List, Full or Simple families of templates
 ###### Styling Attributes
-* stylesheet: There are a set of predefined css classes already defined, but each template can have its own custom css.  These definition will ONLY apply to the current export.
+* stylesheet: There are a [set of predefined css classes already defined](https://github.com/designerpages/documentation/wiki/Export-Templates::Default-Stylesheet), but each template can have its own custom css.  These definition will ONLY apply to the current export.
 * javascript: Javascript can be defined to handle complex layout, logic and styling for the template. It will will ONLY apply to the current export
 ###### Various Pages
 * cover_page: first page of export once per export
