@@ -76,3 +76,9 @@
         </div>
       </div>
     {% endroomrow %}
+
+
+### Address
+    {% if project.show_address && project.office %}
+      {{ project.office_full_address }}
+    {% endif %}
