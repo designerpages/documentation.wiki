@@ -5,7 +5,25 @@ The goal of the Export Template Feature is to allow exports (pdfs now and maybe 
 * Use a templating language (which we will call LiquidDP based on Liquid) to create templates
 * To better understand how a template is created compare a [Final Version](http://dp-documentation.s3.amazonaws.com/export_templates/preview_original/preview.htm) to one with [LiquidDP Codes](http://dp-documentation.s3.amazonaws.com/export_templates/preview_with_notes/preview.htm)
 
-## Glossary
+# Getting Started with Liquid
+
+## Two Kinds of tags
+
+To display the value of an object use `{{ }}` for example to display the project number of a project one would do
+
+    {{ project.project_number }}
+
+To use a function or define an if block use `{% %}`. for example to test if project number is defined one would do
+
+    {% if project.project_number %}
+      {{ project.project_number }} is the project number of the project
+    {% else %}
+      there is no project number defined
+    {% endif %}
+    
+
+
+# Glossary
 
 <dl>
 <dt>Project</dt>
@@ -17,11 +35,11 @@ The goal of the Export Template Feature is to allow exports (pdfs now and maybe 
 </dl>
 
 
-## Flow Template + Export Template = PDF Export
+# Flow Template + Export Template = PDF Export
 
 There are two kinds of templates.  Flow Templates and Export Templates.
 
-### Flow Templates
+## Flow Templates
 
 Flow templates control how the data of a project is iterated across.  Flow templates can only be edited 
 
@@ -29,19 +47,19 @@ Flow templates control how the data of a project is iterated across.  Flow templ
 * Rooms (ONLY COMPATIBLE WITH LIST EXPORT TEMPLATES): loops over all the rooms in a project, then lists the project product in those rooms
 * Manufacturer: loops over all the manufacturers in a project, then lists the project product with that manufacturer
 
-### Export Templates
+## Export Templates
 
 The style of an export is dictated by the contents of the export template
 
-#### Anatomy of an Export
-###### Basic Attributes
+### Anatomy of an Export
+##### Basic Attributes
 * name: name of template
 * description: description of template
 * family: whether the template is part of the List, Full or Simple families of templates
-###### Styling Attributes
+##### Styling Attributes
 * stylesheet: There are a [set of predefined css classes already defined](https://github.com/designerpages/documentation/wiki/Export-Templates::Default-Stylesheet), but each template can have its own custom css.  These definition will ONLY apply to the current export.
 * javascript: Javascript can be defined to handle complex layout, logic and styling for the template. It will will ONLY apply to the current export
-###### Various Pages
+##### Various Pages
 * cover_page: first page of export once per export
 * header: content rendered on top of over every page in export
 * product_preface: content rendered before every project product
@@ -49,13 +67,13 @@ The style of an export is dictated by the contents of the export template
 * product_postface: content rendered after every project product
 * footer: content rendered on the bottom of of over every page in export
 * final_page: last page of export
-###### Settings
+##### Settings
 when a pdf is downloaded it will be in the format of
 
 ```(filename_prefix) (Name of Project) (filename_suffix) (name of template).pdf```
 * filename_prefix: words before the project name in the filename
 * filename_suffix: words after the project name in the filename
-###### Margin
+##### Margin
 * header_margin: how much is reserved for the header
 * footer_margin: how much is reserved for the footer
 * left_margin: left margin
