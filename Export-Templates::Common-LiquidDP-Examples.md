@@ -32,6 +32,8 @@
 
 ### Nested Product
 
+The max attribute determines the maximum amount of nested products that will be displayed
+
     {% nestedproductrow nested in project_product.nested_products max:4 %}
       <div class="nes_main_cont">
         <div class="caption-full2" style="font-weight: bold;">
@@ -105,6 +107,8 @@
 
 
 ### Attribute Row
+
+Separator dictates what character(s) will be displayed between attributes
 
     {% if project_product.custom_attributes %}
       {% attributerow item in project_product.custom_attributes seperator:"&nbsp;&nbsp;-&nbsp;&nbsp;" %}
