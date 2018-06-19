@@ -24,14 +24,24 @@ To use a function or define an if block use `{% %}`. for example to test if proj
 ## The importance of end
 Any block that uses `{% %}` must be closed with a tag starting with end and of the same name
 
-`{% if %}` is closed by `{% endif %}`
-`{% if %}` is closed by `{% endif %}`
+| tag              | is closed by        |
+| -------------    |-------------        |
+| if               | endif               |
+| unless           | endunless           |
+| for              | endfor              |
+| statusrow        | endstatusrow        |
+| nestedproductrow | endnestedproductrow |
+| attributerow     | endattributerow     |
+| roomrow          | endroomrow          |
 
+`{% if %}` is closed by `{% endif %}`
+`{% if %}` is closed by `{% endif %}`
+`{% unless %} is closed
 
 # Liquid Resources
 
 * [Introduction – Liquid template language](https://shopify.github.io/liquid/basics/introduction/)
-
+* [Liquid for Designers](https://github.com/Shopify/liquid/wiki/Liquid-for-Designers)
 
 # Glossary
 
