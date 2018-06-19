@@ -21,6 +21,16 @@ To use a function or define an if block use `{% %}`. for example to test if proj
       there is no project number defined
     {% endif %}
     
+## The importance of end
+Any block that uses `{% %}` must be closed with a tag starting with end and of the same name
+
+`{% if %}` is closed by `{% endif %}`
+`{% if %}` is closed by `{% endif %}`
+
+
+## Liquid Resources
+
+* (Introduction – Liquid template language)[https://shopify.github.io/liquid/basics/introduction/]
 
 
 # Glossary
