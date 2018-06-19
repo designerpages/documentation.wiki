@@ -28,9 +28,9 @@ Any block that uses `{% %}` must be closed with a tag starting with end and of t
 `{% if %}` is closed by `{% endif %}`
 
 
-## Liquid Resources
+# Liquid Resources
 
-* (Introduction – Liquid template language)[https://shopify.github.io/liquid/basics/introduction/]
+* [Introduction – Liquid template language](https://shopify.github.io/liquid/basics/introduction/)
 
 
 # Glossary
