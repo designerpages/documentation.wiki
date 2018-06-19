@@ -83,3 +83,10 @@
     {% if project.show_address && project.office %}
       {{ project.office_full_address }}
     {% endif %}
+
+### Logo
+    {% if project.office_logo %}
+      {{ project.office_logo }}
+    {% else %} 
+      {{ firm_logo }}
+    {% endif %}
