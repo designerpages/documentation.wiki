@@ -1,6 +1,12 @@
 [Project Statuses](#project-statuses)
 
-### Project Statuses Snippet
+[Nested Product](#nested-product)
+
+[Attribute Row](#attribute-row)
+
+[Room Row](#room-row)
+
+### Project Statuses
 
     {% if project.project_statuses %}
       {% statusrow status in project.statuses %}
