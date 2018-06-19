@@ -32,23 +32,76 @@
 
 ### Nested Product
 
-    {% if project_product.nested_products %}
-      {% nestedproductrow nested in project_product.nested_products max:4 %}
-        <div class="nes_main_cont">
-          <div class="caption-full2" style="font-weight: bold;">
-            {{ nested.image_caption }}
-          </div>
-          <div class="nested_thumb">
-            {{ nested.nested_image }}
-          </div>
+    {% nestedproductrow nested in project_product.nested_products max:4 %}
+      <div class="nes_main_cont">
+        <div class="caption-full2" style="font-weight: bold;">
+          {{ nested.image_caption }}
+        </div>
+        <div class="nested_thumb">
+          {{ nested.nested_image }}
+        </div>
 
-          <div class="codeNested">
-            <strong>
-              {{ nested.code }}
-            </strong>
+        <div class="codeNested">
+          <strong>
+            {{ nested.code }}
+          </strong>
+        </div>
+
+        <div class="mls" style="width: 80%; text-align: left; margin-left: 80px">
+          <div class="nested_txt">
+            <strong>{{ nested.name }}</strong>
           </div>
-      {% endnestedproductrow %}
-    {% endif %}
+          <div class="nested_manuf_txt nested-manufacturer">
+            {{ nested.brand_name }}
+          </div>
+        </div>
+
+        <div class="nested_cust_spec">
+          {% if nested.user_nested_qty %}
+            <div class="inline-block fwb" style="font-weight: 600 !important;">
+              Quantity:
+            </div>
+            (
+            {{ nested.parent_total_qty | times: nested.user_nested_qty }}
+            ({{ nested.user_nested_qty }}
+            {% if nested.code %}
+              per {{ nested.code }}
+            {% endif %}
+            x {{ nested.parent_total_qty }}
+            total
+            {% if nested.code %}
+              {{ nested.code }}
+            {% endif %}
+            )
+          {% endif %}
+        </div>
+        <div class="nested_cust_spec">
+          {% attributerow nested_spec in nested.custom_attributes %}
+            <div style="text-align: left">
+              {% if nested_spec.is_divider %}
+                {{ nested_spec.key }}
+              {% else %}
+                <strong>
+                  {{ nested_spec.key }}:
+                </strong>
+                {{ nested_spec.value }}
+              {% endif %}
+            </div>
+          {% endattributerow %}
+        </div>
+        <div class="nested_sells_rep">
+          {% if nested.sales_rep %}
+            <div class="contact-nested-name">{{ nested.sales_rep.name }}</div>
+            <div class="contact-nested-info">   
+              <div class="other-section-details">Email: {{ nested.sales_rep.email }}</div>
+              {% if sales_rep.office_phone %}
+                <div class="other-section-details">Office Phone: {{ nested.sales_rep.office_phone }}</div>
+              {% endif %}
+            </div>
+          {% endif %}
+        </div>
+      </div>
+    {% endnestedproductrow %}
 
 
 ### Attribute Row
