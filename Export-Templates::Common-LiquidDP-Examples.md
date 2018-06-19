@@ -30,7 +30,7 @@
     {% endif %}
 
 
-### Nested Product Snippet
+### Nested Product
 
     {% if project_product.nested_products %}
       {% nestedproductrow nested in project_product.nested_products max:4 %}
@@ -51,7 +51,7 @@
     {% endif %}
 
 
-### Attribute Row Snippet
+### Attribute Row
 
     {% if project_product.custom_attributes %}
       {% attributerow item in project_product.custom_attributes seperator:"&nbsp;&nbsp;-&nbsp;&nbsp;" %}
@@ -67,7 +67,7 @@
       {% endattributerow %}
     {% endif %}
 
-### Room Row Snippet
+### Room Row
 
     {% if project_product.rooms %}
       {% roomrow room in project_product.rooms %}
