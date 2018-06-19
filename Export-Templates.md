@@ -63,9 +63,4 @@ when a pdf is downloaded it will be in the format of
 
 
 
-### Steps
-
-1. Select a pdf
-
-## 
 
