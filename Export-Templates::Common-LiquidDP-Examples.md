@@ -6,6 +6,7 @@
 
 [Room Row](#room-row)
 
+[Address](#address)
 ### Project Statuses
 
     {% if project.project_statuses %}
