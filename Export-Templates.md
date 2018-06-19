@@ -34,9 +34,6 @@ Any block that uses `{% %}` must be closed with a tag starting with end and of t
 | attributerow     | endattributerow     |
 | roomrow          | endroomrow          |
 
-`{% if %}` is closed by `{% endif %}`
-`{% if %}` is closed by `{% endif %}`
-`{% unless %} is closed
 
 # Liquid Resources
 
