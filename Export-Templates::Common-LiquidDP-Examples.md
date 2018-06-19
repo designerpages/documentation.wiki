@@ -53,7 +53,7 @@
 
 ### Attribute Row Snippet
 
-        {% if project_product.custom_attributes %}
+    {% if project_product.custom_attributes %}
       {% attributerow item in project_product.custom_attributes seperator:"&nbsp;&nbsp;-&nbsp;&nbsp;" %}
         <div>
           {% if custom_specification.is_divider %}
