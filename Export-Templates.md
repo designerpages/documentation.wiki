@@ -3,6 +3,7 @@
 The goal of the Export Template Feature is to allow exports (pdfs now and maybe csv/xslx later) to be allow pdfs
 * No need for access to dp20 repo
 * Use a templating language (which we will call LiquidDP based on Liquid) to create templates
+* To better understand how a template is created compare a [Final Version](http://dp-documentation.s3.amazonaws.com/export_templates/preview_original/preview.htm) to one with [LiquidDP Codes](http://dp-documentation.s3.amazonaws.com/export_templates/preview_with_notes/preview.htm)
 
 ## Glossary
 
