@@ -1,4 +1,4 @@
-To better understand how a template is created compare a [Final Version[(http://dp-documentation.s3.amazonaws.com/export_templates/preview_original/preview.htm) to one with [LiquidDP Codes](http://dp-documentation.s3.amazonaws.com/export_templates/preview_with_notes/preview.htm)
+To better understand how a template is created compare a [Final Version](http://dp-documentation.s3.amazonaws.com/export_templates/preview_original/preview.htm) to one with [LiquidDP Codes](http://dp-documentation.s3.amazonaws.com/export_templates/preview_with_notes/preview.htm)
 
 [Project Statuses](#project-statuses)
 
