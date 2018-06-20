@@ -18,7 +18,7 @@
 {% endif %}
 ``` 
 * office\_full\_address - address of the office on a single line ex: `225 W35th, Suite 1100, New York, New York 10001`  
-* statuses - array of ProjectStatus[Drop] objects. can be used with [status row iterator](https://github.com/designerpages/documentation/wiki/Export-Templates::Common-LiquidDP-Examples#project-statuses).  Each instance will be a [ProjectStatus](https://github.com/designerpages/documentation/wiki/Export-Template::Objects-&-Attributes#projectstatus)
+* statuses - array of ProjectStatus[Drop] objects to be used with [status row iterator](https://github.com/designerpages/documentation/wiki/Export-Templates::Common-LiquidDP-Examples#project-statuses).  Each instance will be a [ProjectStatus](https://github.com/designerpages/documentation/wiki/Export-Template::Objects-&-Attributes#projectstatus)
 * status\_dates - lists dates with pipe as seperator ex: `6/23/18 | 6/29/18` or `7/19/18` 
 
 ### ProjectProduct
@@ -46,15 +46,34 @@ Certain values and their labels can be displayed in red when the user designates
 * custom\_specification\_names - names of all custom attributes seperated by | ex:  Red | Large | Symetrical
 * sub\_folder\_names - names of all sub folders seperated by ,
 * tag\_names - alias of sub\_folder\_names
-* custom\_attributes - array of CustomAttribute[Drop] objects. can be used with [status row iterator](https://github.com/designerpages/documentation/wiki/Export-Templates::Common-LiquidDP-Examples#project-statuses).  Each instance will be a [ProjectStatus](https://github.com/designerpages/documentation/wiki/Export-Template::Objects-&-Attributes#projectstatus)
+* custom\_attributes - array of [CustomAttribute[Drop]](https://github.com/designerpages/documentation/wiki/Export-Template::Objects-&-Attributes#customspecificationdrop) objects to be used with [status row iterator](https://github.com/designerpages/documentation/wiki/Export-Templates::Common-LiquidDP-Examples#project-statuses)
+* descendants\_info - list of nested project products in the format of &quot;product name - brand name&quot;, seperated by a |
+* sales\_rep - [SalesRep[Drop]](https://github.com/designerpages/documentation/wiki/Export-Template::Objects-&-Attributes#salesrep) object representing sales representative of the project product
+* sales\_rep\_name - name of associated sales representative of the project product
+* dealer\_name - name of associated dealer of the project product
+* has\_approvals - returns true if product has any approvals (list below)
+  * site\_measure - returns true if project product has site\_measure approval.
+  * site\_measure\_checkbox - uses function above to display [X] if true and [&nbsp;] if false
+  * shop\_drawings - returns true if project product has shop\_drawings approval.
+  * shop\_drawings\_checkbox - uses function above to display [X] if true and [&nbsp;] if false
+  * finish\_sample - returns true if project product has finish\_sample approval.
+  * shop\_drawings\_checkbox - uses function above to display [X] if true and [&nbsp;] if false
+  * cfa - returns true if project product has cfa approval.
+  * cfa\_checkbox - uses function above to display [X] if true and [&nbsp;] if false
+  * prototype - returns true if project product has prototype approval.
+  * prototype\_checkbox - uses function above to display [X] if true and [&nbsp;] if false
+  * seaming\_diagram - returns true if project product has seaming\_diagram approval.
+  * seaming\_diagram\_checkbox - uses function above to display [X] if true and [&nbsp;] if false
+  * strike\_off - returns true if project product has strike\_off approval.
+  * strike\_off\_checkbox - uses function above to display [X] if true and [&nbsp;] if false
+  * flame\_certificate - returns true if project product has flame\_certificate approval.
+  * flame\_certificate\_checkbox - uses function above to display [X] if true and [&nbsp;] if false
 
-* descendants\_info
-* sales\_rep
-* sales\_rep\_name
-* dealer\_name
-* has\_approvals
-* nested\_products
-* nested\_image
+
+
+
+* nested\_products - array of [ProjectProduct[Drop]](https://github.com/designerpages/documentation/wiki/Export-Template::Objects-&-Attributes#salesrep) objects to be used with [nestedproductrow](https://github.com/designerpages/documentation/wiki/Export-Templates::Common-LiquidDP-Examples#nested-product) iterator
+* nested\_image 
 * image\_detail\_1
 * image\_detail\_2
 * image\_detail(num)
