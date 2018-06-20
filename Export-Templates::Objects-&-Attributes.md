@@ -1,8 +1,8 @@
-## Top Level objects
+# Top Level objects
 
 `{{ project }}` and `{{ project_product }}` can be used through the template.  Project and ProjectProduct are not sub objects
 
-### Project
+## Project
 * logo - logo of the project
 * export\_name - name of export as supplied by user
 * export\_name\_length - length of string of "export_name"
@@ -18,10 +18,10 @@
 {% endif %}
 ``` 
 * office\_full\_address - address of the office on a single line ex: `225 W35th, Suite 1100, New York, New York 10001`  
-* statuses - array of ProjectStatus[Drop] objects to be used with [status row iterator](https://github.com/designerpages/documentation/wiki/Export-Templates::Common-LiquidDP-Examples#project-statuses).  Each instance will be a [ProjectStatus](https://github.com/designerpages/documentation/wiki/Export-Templates::Objects-&-Attributes#projectstatus)
+* statuses - array of ProjectStatus[Drop] objects to be used with [status row iterator](https://github.com/designerpages/documentation/wiki/Export-Templates::Custom-Tags-And-Examples#project-statuses).  Each instance will be a [ProjectStatus](https://github.com/designerpages/documentation/wiki/Export-Templates::Objects-&-Attributes#projectstatus)
 * status\_dates - lists dates with pipe as seperator ex: `6/23/18 | 6/29/18` or `7/19/18` 
 
-### ProjectProduct
+## ProjectProduct
 
 Certain values and their labels can be displayed in red when the user designates it as so.  All label functions (ie those ending in label) will be turned red.  It is for this reason that one should use the description_label function rather than type description in the template
 
@@ -41,12 +41,12 @@ Certain values and their labels can be displayed in red when the user designates
 * is\_nested? - alias for is_nested
 * cost\_unit - cost per unit of project product
 * product\_total - total nested products
-* rooms - returns array of rooms of project product.  can be iterated using the room_row function, and each instance would be a room
+* rooms -  array of [ProjectProductRoom](https://github.com/designerpages/documentation/wiki/Export-Templates::Objects-&-Attributes#projectproductroom) objects to be used with [room row iterator](https://github.com/designerpages/documentation/wiki/Export-Templates::Custom-Tags-And-Examples#room-row)
 * dp\_brand\_link - url of the brand page on designerpages ex: [https://www.designerpages.com/brands/certainteed](https://www.designerpages.com/brands/certainteed/?)
 * custom\_specification\_names - names of all custom attributes seperated by | ex:  Red | Large | Symetrical
 * sub\_folder\_names - names of all sub folders seperated by ,
 * tag\_names - alias of sub\_folder\_names
-* custom\_attributes - array of [CustomAttribute[Drop]](https://github.com/designerpages/documentation/wiki/Export-Templates::Objects-&-Attributes#customspecificationdrop) objects to be used with [status row iterator](https://github.com/designerpages/documentation/wiki/Export-Templates::Common-LiquidDP-Examples#project-statuses)
+* custom\_attributes - array of [CustomAttribute[Drop]](https://github.com/designerpages/documentation/wiki/Export-Templates::Objects-&-Attributes#customspecificationdrop) objects to be used with [status row iterator](https://github.com/designerpages/documentation/wiki/Export-Templates::Custom-Tags-And-Examples#project-statuses)
 * descendants\_info - list of nested project products in the format of &quot;product name - brand name&quot;, seperated by a |
 * sales\_rep - [SalesRep[Drop]](https://github.com/designerpages/documentation/wiki/Export-Templates::Objects-&-Attributes#salesrep) object representing sales representative
 * sales\_rep\_name - name of associated sales representative
@@ -68,51 +68,40 @@ Certain values and their labels can be displayed in red when the user designates
   * strike\_off\_checkbox - uses function above to display [X] if true and [&nbsp;] if false
   * flame\_certificate - returns true if project product has flame\_certificate approval.
   * flame\_certificate\_checkbox - uses function above to display [X] if true and [&nbsp;] if false
-* nested\_products - array of [ProjectProduct[Drop]](https://github.com/designerpages/documentation/wiki/Export-Templates::Objects-&-Attributes#salesrep) objects to be used with [nestedproductrow](https://github.com/designerpages/documentation/wiki/Export-Templates::Common-LiquidDP-Examples#nested-product) iterator
-* nested\_image - helper used to display the image WHEN THE INSTANCE IS A NESTED PRODUCT.  ex [`{{nested.nested_image}}`]()
-* image\_detail\_1
-* image\_detail\_2
-* image\_detail(num)
-* image\_caption
-* image
+* nested\_products - array of [ProjectProduct[Drop]](https://github.com/designerpages/documentation/wiki/Export-Templates::Objects-&-Attributes#salesrep) objects to be used with [nestedproductrow](https://github.com/designerpages/documentation/wiki/Export-Templates::Custom-Tags-And-Examples#nested-product) iterator
+* image - primary image
+* image\_caption - caption of primary image
+* image\_detail\_1 - helper to display image detail #1. height &amp; width are defined in template as image\_detail\_height &amp; image\_detail\_width
+* image\_detail\_2 - helper to display image detail #2. height &amp; width are defined in template as image\_detail\_height &amp; image\_detail\_width
+* image\_detail(num)  helper to display image detail. Either 1 or 2 is required as a parameter. height &amp; width are defined in template as image\_detail\_height &amp; image\_detail\_width
+* nested\_image - helper used to display the image WHEN THE INSTANCE IS A NESTED PRODUCT.  ex [`{{nested.nested_image}}`](https://github.com/designerpages/documentation/wiki/Export-Templates::Custom-Tags-And-Examples#nested-product)
 
-### ProjectProductRoom
-* number
-* value
-* units
+## ProjectProductRoom
+* number - room number
+* value - room value
+* units - number of units of project product in the room
 
-### ProjectStatus
+## ProjectStatus
 * has\_both\_dates
 * event\_number
 * event\_date
 
-### SalesRep
+## SalesRep
 * name
-* email\_label
+* email\_label - will be printed red automatically if the project product requires it.
 * email
-* office\_phone\_label
+* office\_phone\_label - will be printed red automatically if the project product requires it.
 * office\_phone
-* mobile\_phone\_label
+* mobile\_phone\_label - will be printed red automatically if the project product requires it.
 * mobile\_phone
 
-### TableRowLoop
-* index
-* index0
-* col0
-* rindex
-* rindex0
-* first
-* last
-* col\_first
-* col\_last
-* increment!
 
-### CustomSpecificationDrop
+## CustomSpecificationDrop (represents custom attributes)
 * key
 * value
 
 <!-- 
-### Office Drop Attributes
+## Office Drop Attributes
 * address\_single\_line - all values on a single line example: `225 W35th, Suite 1100, New York, New York 10001`  
 * address\_multi\_line - all values with address line 1, address line 2, and city state zip all on the same line
 
@@ -121,6 +110,6 @@ Certain values and their labels can be displayed in red when the user designates
 New York, New York 10001
 ```
 
-### Product
+## Product
 * name - 
 -->
