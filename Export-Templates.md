@@ -46,10 +46,10 @@ Any block that uses `{% %}` must be closed with a tag starting with end and of t
 
 Some custom iterators have been created to easily loop over attributes
 
-* [Project Statuses](https://github.com/designerpages/documentation/wiki/Export-Templates::Common-LiquidDP-Examples#project-statuses)
-* [Nested Product](https://github.com/designerpages/documentation/wiki/Export-Templates::Common-LiquidDP-Examples#nested-product)
-* [Attribute Row](https://github.com/designerpages/documentation/wiki/Export-Templates::Common-LiquidDP-Examples#attribute-row)
-* [Room Row](https://github.com/designerpages/documentation/wiki/Export-Templates::Common-LiquidDP-Examples#room-row)
+* [Project Statuses](https://github.com/designerpages/documentation/wiki/Export-Templates::Custom-Tags-And-Examples#project-statuses)
+* [Nested Product](https://github.com/designerpages/documentation/wiki/Export-Templates::Custom-Tags-And-Examples#nested-product)
+* [Attribute Row](https://github.com/designerpages/documentation/wiki/Export-Templates::Custom-Tags-And-Examples#attribute-row)
+* [Room Row](https://github.com/designerpages/documentation/wiki/Export-Templates::Custom-Tags-And-Examples#room-row)
 
 
 # Glossary
