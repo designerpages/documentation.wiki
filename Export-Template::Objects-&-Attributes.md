@@ -43,9 +43,11 @@ Certain values and their labels can be displayed in red when the user designates
 * product\_total - total nested products
 * rooms - returns array of rooms of project product.  can be iterated using the room_row function, and each instance would be a room
 * dp\_brand\_link - url of the brand page on designerpages ex: [https://www.designerpages.com/brands/certainteed](https://www.designerpages.com/brands/certainteed/?)
-* custom\_specification\_names - names of all 
-* tag\_names
-* custom\_attributes
+* custom\_specification\_names - names of all custom attributes seperated by | ex:  Red | Large | Symetrical
+* sub\_folder\_names - names of all sub folders seperated by ,
+* tag\_names - alias of sub\_folder\_names
+* custom\_attributes - array of CustomAttribute[Drop] objects. can be used with [status row iterator](https://github.com/designerpages/documentation/wiki/Export-Templates::Common-LiquidDP-Examples#project-statuses).  Each instance will be a [ProjectStatus](https://github.com/designerpages/documentation/wiki/Export-Template::Objects-&-Attributes#projectstatus)
+
 * descendants\_info
 * sales\_rep
 * sales\_rep\_name
@@ -89,6 +91,10 @@ Certain values and their labels can be displayed in red when the user designates
 * col\_first
 * col\_last
 * increment!
+
+### CustomSpecificationDrop
+* key
+* value
 
 <!-- 
 ### Office Drop Attributes
