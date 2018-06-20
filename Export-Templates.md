@@ -81,33 +81,69 @@ Flow templates control how the data of a project is iterated across.  Flow templ
 The style of an export is dictated by the contents of the export template
 
 ### Anatomy of an Export
+
 ##### Basic Attributes
 * name: name of template
 * description: description of template
-* family: whether the template is part of the List, Full or Simple families of templates
+* family: determines which menu the template is in.  whether the template is part of the List, Full or Simple families of templates
+
 ##### Styling Attributes
-* stylesheet: There are a [set of predefined css classes already defined](https://github.com/designerpages/documentation/wiki/Export-Templates::Default-Stylesheet), but each template can have its own custom css.  These definition will ONLY apply to the current export.
+* stylesheet: There are a set of predefined css classes already defined, but each template can have its own custom css.  These definition will ONLY apply to the current export.
 * javascript: Javascript can be defined to handle complex layout, logic and styling for the template. It will will ONLY apply to the current export
+
 ##### Various Pages
-* cover_page: first page of export once per export
-* header: content rendered on top of over every page in export
-* product_preface: content rendered before every project product
-* product_body: content rendered for every project product
-* product_postface: content rendered after every project product
-* footer: content rendered on the bottom of of over every page in export
-* final_page: last page of export
+A template is made up of various pages.  
+
+* cover\_page: first page of export once per export
+* header: If the template has continous flow enabled, the content is rendered once at the top ofthe page.  If continous flow is disabled the content is rendered on top of over every page in export
+* product\_preface: content rendered before every project product
+* product\_body (REQUIRED): content rendered for every project product
+* product\_postface: content rendered after every project product
+* footer: If the template has continous flow enabled, the content is rendered once at the bottom ofthe page.  If continous flow is disabled the content is rendered on the bottom of over every page in export* final\_page: last page of export
+
 ##### Settings
+
+* landscape\_orienation: print template in landscape format
+* page\_break\_before\_preface: put a page break before every preface
+* page\_break\_before\_body: put a page break before every body
+* page\_break\_before\_postface: put a page break before every postface
+* treat\_nested\_as\_normal: treated nested project products as normal project products
+* include\_cutsheets: include cutsheets immediatly after 
+
+default 
+
+* product\_image\_height: 255
+* product\_image\_width: 255
+* image\_detail\_height: 176
+* image\_detail\_width: 176
+* nested\_image\_size: "medium"
+* nested\_image\_class: nil
+* max\_chars: nil
+* brand\_name\_caption: "Manufacturer"
+* product\_name\_caption: "Style/Series"
+* code\_caption: "Code* "
+* char\_before\_attribute\_seperator: nil
+* char\_after\_attribute\_seperator: nil
+* margin\_top: nil
+* margin\_bottom: nil
+* firm\_logo\_height: 75
+* firm\_logo\_width: 75
+
+
+##### Misc
+
 when a pdf is downloaded it will be in the format of
 
-```(filename_prefix) (Name of Project) (filename_suffix) (name of template).pdf```
-* filename_prefix: words before the project name in the filename
-* filename_suffix: words after the project name in the filename
+```(filename\_prefix) (Name of Project) (filename\_suffix) (name of template).pdf```
+
+* filename\_prefix: words before the project name in the filename
+* filename\_suffix: words after the project name in the filename
+
 ##### Margin
-* header_margin: how much is reserved for the header
-* footer_margin: how much is reserved for the footer
-* left_margin: left margin
-* right_margin: right margin
 
-
+* header\_margin: how much is reserved for the header
+* footer\_margin: how much is reserved for the footer
+* left\_margin: left margin
+* right\_margin: right margin
 
 
