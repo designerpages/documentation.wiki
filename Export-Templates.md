@@ -1,5 +1,11 @@
-# Overview
+### Contents
+* overview - scroll down
+* [list custom dp tags and examples using them](https://github.com/designerpages/documentation/wiki/Export-Templates::Custom-Tags-And-Examples)
+* [stylesheet listing existing styles](https://github.com/designerpages/documentation/wiki/Export-Templates::Default-Stylesheet)
+* [all objects and their attributes](https://github.com/designerpages/documentation/wiki/Export-Templates::Objects-&-Attributes)
+* [Sample Template](http://dp-documentation.s3.amazonaws.com/export_templates/preview_original/preview.htm) vs [Sample Template with codes](http://dp-documentation.s3.amazonaws.com/export_templates/preview_with_notes/preview.htm)
 
+# Overview
 The goal of the Export Template Feature is to allow exports (pdfs now and maybe csv/xslx later) to be allow pdfs
 * No need for access to dp20 repo
 * Use a templating language (which we will call LiquidDP based on Liquid) to create templates
@@ -42,7 +48,17 @@ Any block that uses `{% %}` must be closed with a tag starting with end and of t
 * [Introduction – Liquid template language](https://shopify.github.io/liquid/basics/introduction/)
 * [Liquid for Designers](https://github.com/Shopify/liquid/wiki/Liquid-for-Designers)
 
-## Custom DP Functionality
+## DP Drops
+
+Classes used to represent objects are called drops. Below are the drops created to reference the objests used to generate exports
+
+* [Project](https://github.com/designerpages/documentation/wiki/Export-Templates::Objects-&-Attributes#project)
+* [ProjectProduct](https://github.com/designerpages/documentation/wiki/Export-Templates::Objects-&-Attributes#projectproduct)
+* [ProjectProductRoom](https://github.com/designerpages/documentation/wiki/Export-Templates::Objects-&-Attributes#projectproductroom)
+* [ProjectStatus](https://github.com/designerpages/documentation/wiki/Export-Templates::Objects-&-Attributes#projectstatus)
+* [SalesRep](https://github.com/designerpages/documentation/wiki/Export-Templates::Objects-&-Attributes#salesrep)
+* [CustomSpecificationDrop](https://github.com/designerpages/documentation/wiki/Export-Templates::Objects-&-Attributes#customspecificationdrop-represents-custom-attributes)
+## Custom DP Tags
 
 Some custom iterators have been created to easily loop over attributes
 
