@@ -18,7 +18,7 @@
 {% endif %}
 ``` 
 * office\_full\_address - address of the office on a single line ex: `225 W35th, Suite 1100, New York, New York 10001`  
-* statuses - array of ProjectStatus[Drop] objects. can be used with [status row iterator](#ddd).  Each instance will be a ProjectStatus
+* statuses - array of ProjectStatus[Drop] objects. can be used with [status row iterator](https://github.com/designerpages/documentation/wiki/Export-Templates::Common-LiquidDP-Examples#project-statuses).  Each instance will be a [ProjectStatus](https://github.com/designerpages/documentation/wiki/Export-Template::Objects-&-Attributes#projectstatus)
 * status\_dates - lists dates with pipe as seperator ex: `6/23/18 | 6/29/18` or `7/19/18` 
 
 ### ProjectProduct
