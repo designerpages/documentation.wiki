@@ -121,7 +121,7 @@ default
 * max\_chars: nil
 * brand\_name\_caption: "Manufacturer"
 * product\_name\_caption: "Style/Series"
-* code\_caption: "Code* "
+* code\_caption: "Code"
 * char\_before\_attribute\_seperator: nil
 * char\_after\_attribute\_seperator: nil
 * margin\_top: nil
