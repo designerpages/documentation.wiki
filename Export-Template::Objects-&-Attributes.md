@@ -27,15 +27,15 @@ Certain values and their labels can be displayed in red when the user designates
 
 * brand\_name\_label - label for brand name project product.  Will be printed red automatically if the project product requires it.  is defined in the template. default: Manufacturer
 * brand\_name - brand name of project product.  Will be printed red automatically if the project product requires it.
-* name\_label - label for the name of the project product.  Will be printed red automatically if the project product requires it.  is defined in the template. default: Style/Series:
-* name - name of the project product.  Will be printed red automatically if the project product requires it.
+* name\_label - label for the name.  Will be printed red automatically if the project product requires it.  is defined in the template. default: Style/Series:
+* name - name.  Will be printed red automatically if the project product requires it.
 * dp\_category\_name - name of category selected by user
-* code\_label - label for the code of the project product.  Will be printed red automatically if the project product requires it.  is defined in the template. default: Code:
+* code\_label - label for the code.  Will be printed red automatically if the project product requires it.  is defined in the template. default: Code:
 * code - code of project product.  Will be printed red automatically if the project product requires it.
 * description\_label - label for description of project product.  Will be printed red automatically if the project product requires it.
-* description - description of the project product.  Will be printed red automatically if the project product requires it.
+* description - description.  Will be printed red automatically if the project product requires it.
 * notes\_label - label for notes of project product.  Will be printed red automatically if the project product requires it.
-* notes - notes of the project product.   Will be printed red automatically if the project product requires it.
+* notes - notes.   Will be printed red automatically if the project product requires it.
 * general\_notes - general notes
 * is\_nested - returns true if project product is nested.
 * is\_nested? - alias for is_nested
@@ -48,9 +48,9 @@ Certain values and their labels can be displayed in red when the user designates
 * tag\_names - alias of sub\_folder\_names
 * custom\_attributes - array of [CustomAttribute[Drop]](https://github.com/designerpages/documentation/wiki/Export-Template::Objects-&-Attributes#customspecificationdrop) objects to be used with [status row iterator](https://github.com/designerpages/documentation/wiki/Export-Templates::Common-LiquidDP-Examples#project-statuses)
 * descendants\_info - list of nested project products in the format of &quot;product name - brand name&quot;, seperated by a |
-* sales\_rep - [SalesRep[Drop]](https://github.com/designerpages/documentation/wiki/Export-Template::Objects-&-Attributes#salesrep) object representing sales representative of the project product
-* sales\_rep\_name - name of associated sales representative of the project product
-* dealer\_name - name of associated dealer of the project product
+* sales\_rep - [SalesRep[Drop]](https://github.com/designerpages/documentation/wiki/Export-Template::Objects-&-Attributes#salesrep) object representing sales representative
+* sales\_rep\_name - name of associated sales representative
+* dealer\_name - name of associated dealer
 * has\_approvals - returns true if product has any approvals (list below)
   * site\_measure - returns true if project product has site\_measure approval.
   * site\_measure\_checkbox - uses function above to display [X] if true and [&nbsp;] if false
