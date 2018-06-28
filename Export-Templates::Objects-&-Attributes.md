@@ -94,7 +94,14 @@ Certain values and their labels can be displayed in red when the user designates
 * office\_phone
 * mobile\_phone\_label - will be printed red automatically if the project product requires it.
 * mobile\_phone
-
+* address\_1
+* address\_2
+* city
+* state
+* zip
+* country
+* company\_website
+* title
 
 ## CustomSpecificationDrop (represents custom attributes)
 * key
