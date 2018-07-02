@@ -2,7 +2,7 @@
 
 `{{ project }}` and `{{ project_product }}` can be used through the template.  Project and ProjectProduct are not sub objects
 
-## Project
+## project
 * logo - logo of the project
 * export\_name - name of export as supplied by user
 * export\_name\_length - length of string of "export_name"
@@ -21,7 +21,7 @@
 * statuses - array of ProjectStatus[Drop] objects to be used with [status row iterator](https://github.com/designerpages/documentation/wiki/Export-Templates::Custom-Tags-And-Examples#project-statuses).  Each instance will be a [ProjectStatus](https://github.com/designerpages/documentation/wiki/Export-Templates::Objects-&-Attributes#projectstatus)
 * status\_dates - lists dates with pipe as seperator ex: `6/23/18 | 6/29/18` or `7/19/18` 
 
-## ProjectProduct
+## projec_product
 
 Certain values and their labels can be displayed in red when the user designates it as so.  All label functions (ie those ending in label) will be turned red.  It is for this reason that one should use the description_label function rather than type description in the template
 
@@ -81,12 +81,12 @@ Certain values and their labels can be displayed in red when the user designates
 * value - room value
 * units - number of units of project product in the room
 
-## ProjectStatus
+## project_status
 * has\_both\_dates
 * event\_number
 * event\_date
 
-## SalesRep
+## sales_rep
 * name
 * email\_label - will be printed red automatically if the project product requires it.
 * email
