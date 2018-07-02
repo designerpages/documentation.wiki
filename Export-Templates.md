@@ -2,7 +2,7 @@
 * overview - scroll down
 * [list custom dp tags and examples using them](https://github.com/designerpages/documentation/wiki/Export-Templates::Custom-Tags-And-Examples)
 * [stylesheet listing existing styles](https://github.com/designerpages/documentation/wiki/Export-Templates::Default-Stylesheet)
-* [all objects and their attributes](https://github.com/designerpages/documentation/wiki/Export-Templates::Objects-&-Attributes)
+* [all objects and their attributes &amp; methods](https://github.com/designerpages/documentation/wiki/Export-Templates::Objects-&-Attributes)
 * [Sample Template](http://dp-documentation.s3.amazonaws.com/export_templates/preview_original/preview.htm) vs [Sample Template with codes](http://dp-documentation.s3.amazonaws.com/export_templates/preview_with_notes/preview.htm)
 
 # Overview
